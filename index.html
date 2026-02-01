@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Designer Live Preview</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- Include html2canvas -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  </head>
+  <body>
+    <div class="editor-panel">
+      <h2>Editor Panel</h2>
+
+      <!-- Text Inputs with Labels -->
+      <label>
+        Student Name:
+        <input type="text" id="studentNameInput" placeholder="Student Name" />
+      </label>
+
+      <label>
+        Congratulations Text:
+        <input
+          type="text"
+          id="congratsInput"
+          placeholder="Congratulations Text"
+        />
+      </label>
+
+      <label>
+        COE Text:
+        <input type="text" id="coeInput" placeholder="COE Text" />
+      </label>
+
+      <label>
+        Consultancy Name:
+        <input
+          type="text"
+          id="consultancyNameInput"
+          placeholder="Consultancy Name"
+        />
+      </label>
+
+      <label>
+        Email:
+        <input type="text" id="emailInput" placeholder="Email" />
+      </label>
+
+      <label>
+        Phone:
+        <input type="text" id="phoneInput" placeholder="Phone" />
+      </label>
+
+      <label>
+        Location:
+        <input type="text" id="locationInput" placeholder="Location" />
+      </label>
+
+      <label>
+        Website:
+        <input type="text" id="websiteInput" placeholder="Website" />
+      </label>
+
+      <label>
+        Branch 1:
+        <input type="text" id="branch1Input" placeholder="Branch 1" />
+      </label>
+
+      <label>
+        Branch 2:
+        <input type="text" id="branch2Input" placeholder="Branch 2" />
+      </label>
+
+      <!-- Image Inputs -->
+      <label>
+        Student Photo:
+        <input type="file" id="studentPhotoInput" accept="image/*" />
+      </label>
+
+      <label>
+        Background Image:
+        <input type="file" id="backgroundInput" accept="image/*" />
+      </label>
+
+      <label>
+        Flag Image:
+        <input type="file" id="flagInput" accept="image/*" />
+      </label>
+
+      <label>
+        Approved Logo:
+        <input type="file" id="approvedLogoInput" accept="image/*" />
+      </label>
+
+      <label>
+        Consultancy Logo:
+        <input type="file" id="consultancyLogoInput" accept="image/*" />
+      </label>
+
+      <button id="downloadBtn">Download Preview</button>
+    </div>
+
+    <div id="live-preview-panel">
+      <div class="content-wrapper">
+        <img
+          class="bg-image"
+          src="/images/84dcc570-a45e-4567-ade9-5067bb095a5d.png"
+          alt="Background Image"
+        />
+
+        <div class="content">
+          <div class="flag">
+            <img src="/images/flag_jpn.png" alt="Japan Flag" />
+          </div>
+
+          <div class="congratulations">Congratulations</div>
+          <div class="coe_gurante_jpn">Japan COE Granted</div>
+
+          <!-- FLEXBOX CENTER WRAPPER FOR STUDENT PIC + APPROVED LOGO -->
+          <div class="student-wrapper">
+            <div class="std_pic">
+              <!-- <img
+                src="/images/9ad81c1d-9653-4ede-ba58-dd0cab8b90ce.png"
+                alt="Student Image"
+              /> -->
+            </div>
+
+            <div class="approved_logo">
+              <img src="/images/approved.png" alt="Approved Logo" />
+            </div>
+          </div>
+
+          <div class="std_name">Prabin Sharma</div>
+
+          <div class="consulatency_info">
+            <div class="consulatency_logo">
+              <img src="/images/logo.png" alt="Consultancy Logo" />
+              <p>A.B.M EDUCATIONAL CONSULTANCY PVT. LTD</p>
+            </div>
+            <div class="consulatency_details">
+              <p><span class="icon">📧</span> info.abmedu@gmail.com</p>
+              <p><span class="icon">📞</span> 9851208485</p>
+              <p><span class="icon">📍</span> Gongabu, Kathmandu</p>
+              <p><span class="icon">🌐</span> https://abm.edu.np</p>
+            </div>
+          </div>
+
+          <div class="consultancy_branch">
+            <p>Lalitpur: Imadole Opposite of Krishna Mandir, 9851430033</p>
+            <p>Kathmandu: Gongabu Chowk, 01-5905217</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
